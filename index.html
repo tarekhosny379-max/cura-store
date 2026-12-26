@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كيورا فيوتشر | مستلزمات طبية للصيدليات</title>
+<meta name="description" content="مستلزمات طبية وإكسسوارات صيدلية. اختار المنتجات وابعت طلبك على الواتساب.">
+<meta name="theme-color" content="#062f87">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#top"><img src="logo.png" alt="" width="44" height="44"><span>CURA <small>FUTURE</small></span></a>
+  <button class="btn light" data-open>طلبك <b class="count">0</b></button>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <h1>مستلزمات صيدليتك في طلب واحد</h1>
+  <p>اختار الأصناف والكميات، وابعت الطلب كله في رسالة واتساب.</p>
+  <a class="btn light" href="#products">شوف المنتجات</a>
+  <a class="btn line" id="hello" target="_blank" rel="noopener">كلمنا واتساب</a>
+</div></div>
+
+<section id="products"><div class="wrap">
+  <h2>المنتجات <small id="total"></small></h2>
+  <div class="filters">
+    <input id="q" type="search" placeholder="دوّر بالاسم أو الماركة أو الكود" aria-label="بحث">
+    <select id="brand" aria-label="الماركة"></select>
+  </div>
+  <div id="cats" class="cats"></div>
+  <ul id="grid"></ul>
+  <p id="status" role="status">بنحمّل المنتجات…</p>
+  <label id="pick" class="btn" hidden>اختار ملف products.xlsx للمعاينة<input type="file" accept=".xlsx" hidden></label>
+  <button id="more" class="btn" hidden>عرض المزيد</button>
+</div></section>
+
+<section class="how"><div class="wrap">
+  <h2>إزاي تطلب</h2>
+  <ol><li><b>اختار</b> الصنف والمقاس والكمية</li><li><b>ابعت</b> الطلب على الواتساب</li><li><b>نجهز ونوصل</b> لحد الصيدلية</li></ol>
+  <p>فيه حد أدنى للطلب حسب المنطقة، اسألنا عنه.</p>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h2>تواصل معانا</h2>
+  <div id="links"></div>
+  <p dir="ltr">Cura Future for Distribution Medical Supply and Cosmetics</p>
+</div></footer>
+
+<button class="btn float" data-open hidden>راجع الطلب (<b class="count">0</b>)</button>
+
+<dialog id="dlg">
+  <div class="dh"><h2>راجع طلبك</h2><button class="btn small" id="shut">إغلاق</button></div>
+  <ul id="items"></ul>
+  <p id="sum"></p>
+  <form id="order">
+    <input id="pharmacy" placeholder="اسم الصيدلية" required>
+    <input id="area" placeholder="المنطقة" required>
+    <button class="btn">ابعت على الواتساب</button>
+  </form>
+</dialog>
+
+<script src="vendor/xlsx.mini.min.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
